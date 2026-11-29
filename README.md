@@ -1,11 +1,12 @@
-# Wizard's Mob Run policy pages
+# Wizard's Mob Run, policy pages
 
-Public host for the App-Store-facing policy pages of the **Wizard's Mob Run**
-iOS game, served via GitHub Pages:
+Privacy policy, accessibility and support pages for **Wizard's Mob Run**, a crowd runner game for iPhone with spellcasting and a trivia mode.
 
-- Privacy: https://gokfur.github.io/wizards-mob-run-policies/privacy
-- Support: https://gokfur.github.io/wizards-mob-run-policies/support
+- [Privacy policy](https://gokfur.github.io/wizards-mob-run-policies/privacy)
+- [Accessibility](https://gokfur.github.io/wizards-mob-run-policies/accessibility)
+- [Support](https://gokfur.github.io/wizards-mob-run-policies/support)
+- [Get the app on the App Store](https://apps.apple.com/app/id6802470547)
 
-Source of truth for the game itself lives in the private repo
-`gokfur/wizards-mob-run` (the privacy text mirrors its `PRIVACY.md`).
+## Updating
 
+Edit the Markdown files and push to `main`. GitHub Pages republishes the site within a minute or two.
